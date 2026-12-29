@@ -11,7 +11,7 @@ However, there is a twist: They can't close the window. It will stay there... fo
    - Via an `.exe` file
    - Via a `.bat` file
 
-The `.bat` file has a MUCH smaller size and is easier distributable, but requires an internet connection to launch the first time (it downloads and runs the `.exe` file. The file contents are also easily readable with a text editor<br>
+The `.bat` file has a MUCH smaller size and is easier distributable, but requires an internet connection to launch the first time (it downloads and runs the `.exe` file. The file contents are also easily readable with a text editor, and may be more suspicious when sent to someone<br>
 The `.exe` file can be ran regardless of internet connection
 
 ### Features:
